@@ -23,7 +23,7 @@ The Vrm Meta Object tells the VrmVMC node how to map VMC bone data to your speci
 3. **Right-click** on an existing VrmMetaObject and select **Duplicate**
    - Or create a new one: **Right-click > VRM4U > Vrm Meta Object**
 
-![Step 1](Docs/image2.png)
+<img width="985" height="348" alt="image2" src="https://github.com/user-attachments/assets/42354e2f-2d58-49bf-a63a-266408efcc9e" />
 
 ---
 
@@ -49,7 +49,7 @@ Choose the skeleton type that matches your character:
    - This will automatically detect and map bones based on the skeleton type
    - Check the **Output Log** to see which bones were mapped
 
-![Meta Object Config](Docs/image4.png)
+<img width="1153" height="548" alt="image4" src="https://github.com/user-attachments/assets/bbee03ff-55a7-46d0-abcc-f6f25db0f8c3" />
 
 ### Custom Bone Overrides (Optional)
 If Auto-Populate didn't map all bones correctly, you can manually override specific bones:
@@ -63,7 +63,7 @@ If Auto-Populate didn't map all bones correctly, you can manually override speci
 1. **Save** the Meta Object
 2. **Rename** it to something descriptive (e.g., `Meta_MyCharacter` or `Mixamo_Meta`)
 
-![Save Meta](Docs/image3.png)
+<img width="453" height="275" alt="image3" src="https://github.com/user-attachments/assets/2e9458b3-2d8e-4d27-b71b-449a278119da" />
 
 ---
 
