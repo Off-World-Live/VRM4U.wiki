@@ -86,8 +86,8 @@ Now we'll create an Animation Blueprint that uses the VrmVMC node.
    - Assign your **Vrm Meta Object** (the one you created in Step 2)
 5. **Connect** the pose output pin from VrmVMC to the **Result** node
 
-![Anim Blueprint](Docs/image5.png)
-![Connect Meta](Docs/image8.png)
+<img width="1917" height="1041" alt="image5" src="https://github.com/user-attachments/assets/5eb995d9-5c59-458f-9479-e24f64ea897a" />
+<img width="991" height="488" alt="image8" src="https://github.com/user-attachments/assets/a75e93df-80c4-4acb-a0f9-ba4ccf965ec7" />
 
 ### Configure VrmVMC Settings
 
@@ -104,7 +104,7 @@ In the VrmVMC node details, you can configure:
 
 If certain bones need adjustment, you can add **Transform (Modify) Bone** nodes after the VrmVMC node to tweak specific bone transforms.
 
-![Transform Bone Node](Docs/image6.png)
+<img width="527" height="495" alt="image6" src="https://github.com/user-attachments/assets/212bfe8d-5998-4789-a6f6-0e66be24c745" />
 
 Common adjustments:
 - Spine rotation offsets
