@@ -49,7 +49,7 @@ Choose the skeleton type that matches your character:
    - This will automatically detect and map bones based on the skeleton type
    - Check the **Output Log** to see which bones were mapped
 
-<img width="1153" height="548" alt="image4" src="https://github.com/user-attachments/assets/bbee03ff-55a7-46d0-abcc-f6f25db0f8c3" />
+<img width="850" height="350" alt="image4" src="https://github.com/user-attachments/assets/bbee03ff-55a7-46d0-abcc-f6f25db0f8c3" />
 
 ### Custom Bone Overrides (Optional)
 If Auto-Populate didn't map all bones correctly, you can manually override specific bones:
@@ -86,7 +86,7 @@ Now we'll create an Animation Blueprint that uses the VrmVMC node.
    - Assign your **Vrm Meta Object** (the one you created in Step 2)
 5. **Connect** the pose output pin from VrmVMC to the **Result** node
 
-<img width="1917" height="1041" alt="image5" src="https://github.com/user-attachments/assets/5eb995d9-5c59-458f-9479-e24f64ea897a" />
+<img width="991" height="488" alt="image5" src="https://github.com/user-attachments/assets/5eb995d9-5c59-458f-9479-e24f64ea897a" />
 <img width="991" height="488" alt="image8" src="https://github.com/user-attachments/assets/a75e93df-80c4-4acb-a0f9-ba4ccf965ec7" />
 
 ### Configure VrmVMC Settings
@@ -104,7 +104,7 @@ In the VrmVMC node details, you can configure:
 
 If certain bones need adjustment, you can add **Transform (Modify) Bone** nodes after the VrmVMC node to tweak specific bone transforms.
 
-<img width="527" height="495" alt="image6" src="https://github.com/user-attachments/assets/212bfe8d-5998-4789-a6f6-0e66be24c745" />
+<img width="350" height="350" alt="image6" src="https://github.com/user-attachments/assets/212bfe8d-5998-4789-a6f6-0e66be24c745" />
 
 Common adjustments:
 - Spine rotation offsets
